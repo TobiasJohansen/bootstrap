@@ -34,8 +34,14 @@ echo "==> Setting up dotfiles..."
 if [ ! -d ~/dotfiles ]; then
   git clone git@github.com:TobiasJohansen/dotfiles.git ~/dotfiles >/dev/null 2>&1
 fi
+
 stow -d ~/dotfiles -t ~ . >/dev/null
 source ~/.bashrc
+
+if [ -f /mnt/c/Windows/explorer.exe ]; then
+  mkdir -p "$HOME/.local/bin"
+  ln -sfn /mnt/c/Windows/explorer.exe "$HOME/.local/bin/explorer"
+fi
 
 cd ~/
 
