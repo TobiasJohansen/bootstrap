@@ -40,7 +40,7 @@ source ~/.bashrc
 
 if [ -f /mnt/c/Windows/explorer.exe ]; then
   mkdir -p "$HOME/.local/bin"
-  ln -sfn /mnt/c/Windows/explorer.exe "$HOME/.local/bin/explorer"
+  ln -sfn /mnt/c/Windows/explorer.exe "$HOME/.local/bin/explorer.exe"
 fi
 
 cd ~/
