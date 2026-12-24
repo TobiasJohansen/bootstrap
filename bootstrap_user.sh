@@ -45,7 +45,8 @@ fi
 
 cd ~/
 
-pnpm env use --global lts >/dev/null
+fnm install --lts --use >/dev/null 2>&1
+fnm default lts-latest >/dev/null 2>&1
 
 echo "==> Bootstrap complete"
 
